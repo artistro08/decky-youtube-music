@@ -1,6 +1,10 @@
 {
   "name": "decky-youtube-music",
   "version": "0.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artistro08/decky-youtube-music.git"
+  },
   "description": "A Decky Loader plugin to control YouTube Music (th-ch/youtube-music) from the Steam Deck sidebar.",
   "type": "module",
   "scripts": {
